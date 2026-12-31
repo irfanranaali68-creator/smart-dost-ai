@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Dost AI</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101426;
+  color: white;
+}
+header {
+  padding: 24px;
+  text-align: center;
+  background: #202b50;
+}
+header h1 { color: #70d6ff; }
+main {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+.card {
+  background: #202b50;
+  padding: 20px;
+  margin: 14px 0;
+  border-radius: 16px;
+}
+button {
+  background: #3988ff;
+  border: none;
+  color: white;
+  padding: 13px;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 16px;
+}
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  margin: 12px 0;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>🤖 Smart Dost AI</h1>
+  <p>آپ کا ذہین ڈیجیٹل دوست</p>
+</header>
+<main>
+  <div class="card">
+    <h2>السلام علیکم! 👋</h2>
+    <p>خوش آمدید! آج آپ کیا کرنا چاہتے ہیں؟</p>
+  </div>
+  <div class="card">
+    <h3>💬 AI سے بات کریں</h3>
+    <input id="question" placeholder="اپنا سوال لکھیں...">
+    <button onclick="ask()">سوال بھیجیں</button>
+    <p id="answer"></p>
+  </div>
+  <div class="card">
+    <h3>🌐 زبان کا ترجمہ</h3>
+    <p>اردو، انگلش اور دوسری زبانوں کے لیے ترجمہ کی سہولت جلد شامل ہوگی۔</p>
+  </div>
+  <div class="card">
+    <h3>✍️ تحریر لکھیں</h3>
+    <p>درخواستیں، خطوط اور تحریریں لکھنے کی سہولت جلد شامل ہوگی۔</p>
+  </div>
+</main>
+<script>
+function ask() {
+  const q = document.getElementById("question").value.trim();
+  const a = document.getElementById("answer");
+  a.textContent = q
+    ? "آپ کا سوال موصول ہوگیا: " + q + "۔ حقیقی AI جواب کی سہولت ابھی منسلک نہیں ہے۔"
+    : "پہلے اپنا سوال لکھیں۔";
+}
+</script>
+</body>
+</html>
