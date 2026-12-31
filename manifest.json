@@ -1,1 +1,13 @@
 
+{
+  "name": "Smart Dost AI",
+  "short_name": "Smart Dost",
+  "description": "Aap ka intelligent digital dost",
+  "start_url": "/smart-dost-ai/",
+  "scope": "/smart-dost-ai/",
+  "display": "standalone",
+  "background_color": "#101426",
+  "theme_color": "#202b50",
+  "orientation": "portrait"
+}
+
