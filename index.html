@@ -2,6 +2,8 @@
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
+ <link rel="manifest" href="/smart-dost-ai/manifest.json">
+<meta name="theme-color" content="#202b50"> 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Smart Dost AI</title>
@@ -84,4 +86,17 @@ function ask() {
 }
 </script>
 </body>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register(
+      "/smart-dost-ai/service-worker.js"
+    ).then(() => {
+      console.log("Smart Dost AI Ready!");
+    }).catch(error => {
+      console.log("Error:", error);
+    });
+  });
+}
+</script>
 </html>
